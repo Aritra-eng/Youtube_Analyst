@@ -1,0 +1,16 @@
+<svg width="420" height="260" viewBox="0 0 420 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Video analysis preview</title>
+  <desc id="desc">A stylized video card connected to summary lines and AI sparkles.</desc>
+  <rect x="48" y="40" width="324" height="180" rx="28" fill="#101426" stroke="#29304D"/>
+  <rect x="74" y="68" width="146" height="88" rx="18" fill="#1B2138"/>
+  <path d="M132 126V98L157 112L132 126Z" fill="#FF3158"/>
+  <rect x="242" y="77" width="82" height="10" rx="5" fill="#5865F2"/>
+  <rect x="242" y="101" width="104" height="8" rx="4" fill="#65708F"/>
+  <rect x="242" y="122" width="76" height="8" rx="4" fill="#65708F"/>
+  <rect x="84" y="176" width="252" height="10" rx="5" fill="#2B3352"/>
+  <rect x="84" y="195" width="192" height="10" rx="5" fill="#2B3352"/>
+  <path d="M352 45L358 58L372 64L358 70L352 84L346 70L332 64L346 58L352 45Z" fill="#24D6A5"/>
+  <path d="M51 152L56 163L68 168L56 173L51 185L46 173L34 168L46 163L51 152Z" fill="#8B5CF6"/>
+  <circle cx="204" cy="40" r="5" fill="#FFB545"/>
+  <circle cx="366" cy="198" r="4" fill="#24D6A5"/>
+</svg>
